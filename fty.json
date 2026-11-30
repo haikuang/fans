@@ -121,7 +121,7 @@
 
     {
       "key": "剧圈99",
-      "name": "剧圈┃APP",
+      "name": "剧圈 • APP",
       "type": 3,
       "api": "csp_App99",
       "ext": {
@@ -137,7 +137,7 @@
 
     {
       "key": "半日99",
-      "name": "半日┃APP",
+      "name": "半日 • APP",
       "type": 3,
       "api": "csp_App99",
       "ext": {
@@ -175,7 +175,7 @@
 
     {
       "key": "苹果",
-      "name": "苹果┃APP",
+      "name": "苹果 • APP",
       "type": 3,
       "api": "csp_AppDrama",
       "searchable": 1,
@@ -196,8 +196,8 @@
     },
 
     {
-        "key": "蓝鹰",
-        "name": "蓝鹰┃APP",
+      "key": "蓝鹰",
+      "name": "蓝鹰 • APP",
       "type": 3,
       "api": "csp_AppQi",
       "searchable": 1,
