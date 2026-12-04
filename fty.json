@@ -1,5 +1,5 @@
 {
-  "spider": "./fty.jar;md5;dfd864bebe16bc5a121ef1f008430bb2",
+  "spider": "./fty.jar;md5;5016465ca87e33ac85c3d8468a44fcd5",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
@@ -628,7 +628,7 @@
       "timeout": 30,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
+      "changeable": 0,
       "ext": {
         "Cloud-drive": "tvfan/Cloud-drive.txt"
       }
