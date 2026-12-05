@@ -358,16 +358,6 @@
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
 
-    {
-      "key": "csp_Dygang",
-      "name": "🧲电影港┃磁力",
-      "type": 3,
-      "jar":"./lib/Yoursmile.jar",
-      "api": "csp_Dygang",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
 
    {
       "name": "📦蒙太奇",
@@ -595,16 +585,6 @@
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/美剧侠.py",
       "jar":"./lib/分享者0.zip"
     },
-
-    {
-      "key": "js_腾讯视频",
-      "name": "企鹅┃影视",
-      "type": 3,
-      "api": "./lib/drpy2.min.js",
-      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/qq.js",
-      "jar":"./lib/分享者0.zip"
-    },
-
 
     {
       "key": "py_极速",
