@@ -178,7 +178,7 @@
         "host": "",
         "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
         "version": "1.0.0.3",
-        "decrypt": "0"
+        "decrypt": "1"
       },
       "jar": "./lib/spider.jar"
     },
@@ -346,15 +346,15 @@
 
 
     {
-      "name": "瓜子┃影视",
-      "key": "csp_Guazi",
+      "key": "天天",
+      "name": "⛅天天",
       "type": 3,
-      "jar":"./lib/Yoursmile.jar",
-      "api": "csp_GuaziAmns",
+      "api": "csp_TTian",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0,
-      "ext": "Guazi",
+      "filterable": 1,
+      "ext": "7lj763gg0939791h1l3888jig44gi291li"
+    },
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
 
@@ -488,6 +488,7 @@
       "filterable": 0,
       "jar":"./lib/分享者0.zip"
     },
+
 
     {
       "key": "影探",
