@@ -349,12 +349,12 @@
       "key": "天天",
       "name": "⛅天天",
       "type": 3,
+      "jar":"./lib/Yoursmile.jar",
       "api": "csp_TTian",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "7lj763gg0939791h1l3888jig44gi291li",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+      "ext": "7lj763gg0939791h1l3888jig44gi291li"
     },
 
 
@@ -511,15 +511,6 @@
       "filterable": 0,
       "jar":"./lib/分享者0.zip"
     },
-
-    {
-      "key": "咕噜",
-      "name": "咕噜┃影视",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/分享咕噜.py",
-      "jar":"./lib/分享者0.zip"
-    },
-
 
     {
       "key": "mnyy",
