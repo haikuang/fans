@@ -1,5 +1,5 @@
 {
-  "spider": "./fty.jar;md5;95f26899d1e3329c032aff66d595eed2",
+  "spider": "./fty.jar",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
@@ -559,7 +559,7 @@
       "name": "联盟┃影视",
       "type": 3,
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/skapp.py",
-       "ext": {
+      "ext": {
         "host": "https://kankelm.cn:2024/appdomain.txt",
         "key": "ygcnbcvybqqckwqy",
         "iv": "1583560747143708"
