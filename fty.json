@@ -493,6 +493,19 @@
     },
 
     {
+      "key": "mk4K",
+      "name": "秒看┃影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/MiaoKan4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "jar":"./lib/分享者0.zip"
+    },
+
+
+
+    {
       "key": "qkyy",
       "name": "全看┃影视",
       "type": 3,
