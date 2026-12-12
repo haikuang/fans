@@ -40,15 +40,6 @@
       "jar":"./lib/分享者0.zip"
     },
 
-    {
-      "key": "js_好趣",
-      "name": "好趣直播",
-      "type": 3,
-      "api": "./lib/drpy2.min.js",
-      "ext": "./lib/好趣.js",
-      "jar":"./lib/分享者0.zip"
-    },
-
 
     {
       "key": "华数",
