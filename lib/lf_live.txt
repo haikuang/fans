@@ -23,7 +23,9 @@ https://gh-proxy.org/https://raw.githubusercontent.com/cs3306/IPTV-Sources/refs/
 https://gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u
 #IPTV-6•综合
 https://gh-proxy.org/https://raw.githubusercontent.com/best-fan/iptv-sources/refs/heads/main/cn_all.m3u8
-#分享者•综合
-https://gh-proxy.org/https://raw.githubusercontent.com/haikuang/fans/refs/heads/main/lib/live.txt
 #IPTV-7•综合
 https://gcore.jsdelivr.net/gh/twh808/iptv-live@main/output/live.txt
+#IPTV-8•综合
+http://45.192.97.170:5211/801210
+#IPTV-9•综合
+https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png
