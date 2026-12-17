@@ -438,7 +438,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Mtq",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/c7d4ffca-14e3-489f-a385-839171aecdcf.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
     },
 
     {
@@ -451,7 +451,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Xyz",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/c7d4ffca-14e3-489f-a385-839171aecdcf.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
     },
 
     {
@@ -464,7 +464,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Dsx",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/c7d4ffca-14e3-489f-a385-839171aecdcf.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
     },
 
     {
@@ -477,7 +477,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Xsz",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/c7d4ffca-14e3-489f-a385-839171aecdcf.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
     },
 
 
@@ -491,7 +491,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Zjdr",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/c7d4ffca-14e3-489f-a385-839171aecdcf.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
     },
 
     {
@@ -504,7 +504,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "Dubk",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/c7d4ffca-14e3-489f-a385-839171aecdcf.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
     },
 
     {
@@ -517,7 +517,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "Xxxg",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/c7d4ffca-14e3-489f-a385-839171aecdcf.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
     },
 
     {
@@ -528,21 +528,21 @@
       "api": "csp_TStyAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/c7d4ffca-14e3-489f-a385-839171aecdcf.png"
+      "changeable": 0,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
     },
 
     {
-      "name": "酷听┃音乐",
+      "name": "🎸酷我音乐",
       "key": "Kuwo",
       "type": 3,
       "jar":"./lib/Yoursmile.jar",
       "api": "csp_KuwoAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
+      "changeable": 0,
       "genre": "music",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/c7d4ffca-14e3-489f-a385-839171aecdcf.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
     },
 
 
