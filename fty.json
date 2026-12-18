@@ -219,18 +219,6 @@
     },
 
     {
-      "key": "dongpiandi",
-      "name": "懂片帝 • AI",
-      "type": 3,
-      "api": "./lib/懂片帝.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1,
-      "jar": "./lib/spider.jar"
-    },
-
-    {
       "key": "独播影视",
       "name": "独播┃影视",
       "type": 3,
