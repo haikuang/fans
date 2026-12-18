@@ -50,15 +50,6 @@
     },
 
     {
-      "key": "一曲肝肠断",
-      "name": "戏曲┃合集",
-      "type": 3,
-      "api": "./lib/drpy2.min.js",
-      "ext": "./lib/分享xq.js",
-      "jar":"./lib/分享者0.zip"
-    },
-
-    {
       "key": "华数",
       "name": "华数 • 影视",
       "type": 3,
