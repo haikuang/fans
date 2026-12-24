@@ -98,6 +98,29 @@
     },
 
     {
+      "key": "天鹅",
+      "name": "天鹅 • APP",
+      "type": 3,
+      "api": "csp_AppTe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "jar": "./lib/spider.jar"
+    },
+
+    {
+      "key": "看么",
+      "name": "看么 • APP",
+      "type": 3,
+      "api": "csp_KanJuMe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "jar": "./lib/spider.jar"
+    },
+
+
+    {
       "key": "多多",
       "name": "多多 • APP",
       "type": 3,
@@ -1261,7 +1284,7 @@
       }
     }
   ],
-  "logo": "https://bdcache1-f1.v3mh.com/image/25-12-16/6941612717007.gif",
+  "logo": "https://img.36krcdn.com/hsossms/20261224/v2_610d1f7b3ec74048b552124a8bb41667@000000_img_000",
   "hosts": [
     "fiizvfck.top=cmcc.vvvv.ee",
     "sub.ottiptv.cc=cmcc.vvvv.ee"
