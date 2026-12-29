@@ -9,6 +9,8 @@
 http://45.192.97.170:5211/164604
 #南风•综合
 https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt
+#Kimentanm•综合
+https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
 #IPTV-1•综合
 https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png
 #IPTV-2•综合
