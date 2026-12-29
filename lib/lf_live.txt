@@ -23,5 +23,6 @@ https://gcore.jsdelivr.net/gh/twh808/iptv-live@main/output/live.txt
 https://gh-proxy.org/https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u
 #IPTV-7•综合
 https://gh-proxy.org/https://raw.githubusercontent.com/Supprise0901/TVBox_live/refs/heads/main/live.txt
-
+#IPTV-8•综合
+https://gh-proxy.org/https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/lib/iptv.m3u
 
