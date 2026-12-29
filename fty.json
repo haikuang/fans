@@ -76,7 +76,7 @@
 
     {
       "key": "TVB云播",
-      "name": "TVB云播",
+      "name": "TVB •影视",
       "type": 3,
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/TVB云播.py",
       "searchable": 1,
@@ -526,7 +526,7 @@
 
     {
       "key": "天天",
-      "name": "⛅天天",
+      "name": "天天┃影视",
       "type": 3,
       "jar":"./lib/Yoursmile.jar",
       "api": "csp_TTian",
@@ -538,7 +538,7 @@
 
     {
       "key": "农民",
-      "name": "👩‍🌾农民",
+      "name": "农民 • 影视",
       "type": 3,
       "jar":"./lib/Yoursmile.jar",
       "api": "csp_XYQHiker",
@@ -549,7 +549,7 @@
     },
 
    {
-      "name": "📦蒙太奇",
+      "name": "蒙太奇┃影视",
       "key": "AppV7Mtq",
       "type": 3,
       "jar":"./lib/Yoursmile.jar",
@@ -562,7 +562,7 @@
     },
 
     {
-      "name": "🍊柚子",
+      "name": "柚子┃影视",
       "key": "AppV7Xyz",
       "type": 3,
       "jar":"./lib/Yoursmile.jar",
@@ -575,7 +575,7 @@
     },
 
     {
-      "name": "📦师兄",
+      "name": "师兄┃影视",
       "key": "AppV7Dsx",
       "type": 3,
       "jar":"./lib/Yoursmile.jar",
@@ -588,7 +588,7 @@
     },
 
     {
-      "name": "📦衔石",
+      "name": "衔石┃影视",
       "key": "AppV7Xsz",
       "type": 3,
       "jar":"./lib/Yoursmile.jar",
@@ -615,7 +615,7 @@
     },
 
     {
-      "name": "⭐杜北",
+      "name": "杜北┃影视",
       "key": "Dubk",
       "type": 3,
       "jar":"./lib/Yoursmile.jar",
@@ -628,7 +628,7 @@
     },
 
     {
-      "name": "🔥经典推荐",
+      "name": "经典┃影视",
       "key": "Xxxg",
       "type": 3,
       "jar":"./lib/Yoursmile.jar",
