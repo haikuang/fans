@@ -679,6 +679,15 @@
     },
 
     {
+      "key": "影探",
+      "name": "影探┃影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/影探.py",
+      "jar":"./lib/分享者0.zip"
+    },
+
+
+    {
       "key": "zy4ktv",
       "name": "追忆┃影视",
       "type": 3,
