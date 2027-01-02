@@ -3,14 +3,14 @@
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
-      "key": "点我切源",
-      "name": "豆瓣索引┃勿信所有视频内任何形式的广告！",
+      "key": "drpy_js_豆瓣",
+      "name": "豆瓣┃勿信所有视频内任何形式的广告！",
       "type": 3,
-      "api": "csp_DouDouGuard",
-      "indexs": 1,
-      "searchable": 0,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/豆瓣.js",
+      "searchable": 1,
       "quickSearch": 0,
-      "changeable": 0
+      "changeable": 0,
+      "jar": "./lib/spider.jar"
     },
 
 
@@ -749,6 +749,16 @@
       "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/XBPQ/分享农民.json"
     },
 
+    {
+      "key": "点我切源",
+      "name": "片单┃ <优化安卓4>",
+      "type": 3,
+      "api": "csp_DouDouGuard",
+      "indexs": 1,
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
 
     {
       "key": "MDrive",
