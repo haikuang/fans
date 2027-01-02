@@ -110,7 +110,17 @@
       "jar": "./lib/spider.jar"
     },
 
-
+    {
+      "key": "kkys",
+      "name": "可可 • 影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/kkys.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "jar": "./lib/spider.jar"
+    },
     {
       "key": "多多",
       "name": "多多 • APP",
@@ -639,14 +649,7 @@
       "jar":"./lib/分享者0.zip"
     },
 
-    {
-      "key": "zy4ktv",
-      "name": "追忆┃影视",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/分享追忆.py",
-      "searchable": 1,
-      "jar":"./lib/分享者0.zip"
-    },
+
 
     {
       "key": "dongpiandi",
