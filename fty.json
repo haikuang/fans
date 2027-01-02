@@ -268,66 +268,6 @@
       "jar": "./lib/spider.jar"
     },
 
-
-
-    {
-      "key": "泡沫",
-      "name": "泡沫 • 4K",
-      "type": 3,
-      "api": "csp_Pomo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "site": [
-          "https://pomo.mom",
-          "https://pomo4k.mom",
-          "https://www.omo1.cc",
-          "https://www.omo2.cc",
-          "https://www.omo3.cc"
-        ]
-      },
-      "timeout": 60,
-      "jar": "./lib/spider.jar"
-    },
-
-
-
-    {
-      "key": "六维",
-      "name": "六维 • 4K",
-      "type": 3,
-      "api": "csp_New6v",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "site": [
-          "https://www.xb6v.com",
-          "https://www.hao6v.org"
-        ]
-      },
-      "timeout": 60,
-      "jar": "./lib/spider.jar"
-    },
-
-
-    {
-      "key": "港湾",
-      "name": "港湾 • 4K",
-      "type": 3,
-      "api": "csp_DianYingG",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "site": [
-          "https://www.dyg123.net",
-          "https://www.dyg123.cc"
-        ]
-      },
-      "timeout": 60,
-      "jar": "./lib/spider.jar"
-    },
-
-
     {
       "key": "看剧",
       "name": "看剧 • 影视",
@@ -576,6 +516,29 @@
       "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/农民影视.json"
     },
 
+    {
+      "key": "csp_Dygang",
+      "name": "电影港┃磁力",
+      "type": 3,
+      "jar":"./lib/Yoursmile.jar",
+      "api": "csp_Dygang",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+
+    {
+      "key": "csp_New6v",
+      "name": "新6V┃磁力",
+      "type": 3,
+      "jar":"./lib/Yoursmile.jar",
+      "api": "csp_New6v",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+
+
    {
       "name": "蒙太奇┃影视",
       "key": "AppV7Mtq",
@@ -771,13 +734,6 @@
       "jar":"./lib/分享者0.zip"
     },
 
-    {
-      "key": "分享多多.py",
-      "name": "多多┃影视",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/dd.py",
-      "jar":"./lib/分享者0.zip"
-    },
 
 
     {
@@ -791,17 +747,6 @@
       "jar":"./lib/分享者0.zip"
     },
 
-    {
-      "key": "py_极速",
-      "name": "极速┃影视",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/极速追剧.py",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "jar":"./lib/分享者0.zip"
-    },
 
     {
       "key": "看客联盟[skapp]",
